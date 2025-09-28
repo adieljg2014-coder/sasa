@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎮 Portal de Minijuegos</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f2f2f2; }
+    header, footer { background: #222; color: white; text-align: center; padding: 15px; }
+    #ads { margin: 10px auto; text-align: center; }
+    #gameArea { margin: 20px; padding: 20px; background: white; border-radius: 8px; min-height: 400px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); }
+    button { margin: 5px; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; background: #4CAF50; color: white; }
+    button:hover { background: #45a049; }
+  </style>
+  <!-- Script de AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1>🎮 Portal de Minijuegos</h1>
+  </header>
+
+  <!-- Anuncio superior -->
+  <div id="ads">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXX"
+         data-ad-slot="1111111111"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <div style="text-align:center;">
+    <button onclick="loadGame('ticTacToe')">Tic Tac Toe</button>
+    <button onclick="loadGame('snake')">Snake</button>
+    <button onclick="loadGame('pong')">Pong</button>
+  </div>
+
+  <div id="gameArea"></div>
+
+  <!-- Anuncio inferior -->
+  <div id="ads">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXXXXXXXXX"
+         data-ad-slot="2222222222"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <footer>
+    <p>© 2025 Mi Portal de Juegos</p>
+  </footer>
+
+  <script>
+    const gameArea = document.getElementById('gameArea');
+
+    function loadGame(game) {
+      gameArea.innerHTML = ""; 
+      if (game === "ticTacToe") {
+        gameArea.innerHTML = "<h2>Tic Tac Toe</h2><p>(Aquí va el juego)</p>";
+      } else if (game === "snake") {
+        gameArea.innerHTML = "<h2>Snake</h2><p>(Aquí va el juego)</p>";
+      } else if (game === "pong") {
+        gameArea.innerHTML = "<h2>Pong</h2><p>(Aquí va el juego)</p>";
+      }
+    }
+  </script>
+</body>
+</html>
